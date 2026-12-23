@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Roberto
 
-<!--
-**robertobozzini/robertobozzini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a Computer Science student at the [University of Milan (UniMi)](https://www.unimi.it/en).  
+⚡ I enjoy competitive programming and learning about things by creating and experimenting.
 
-Here are some ideas to get you started:
+[![LinkedIn: Roberto Bozzini](https://img.shields.io/badge/-Roberto_Bozzini-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/roberto-bozzini-6370ba427/)
+![GitHub followers](https://img.shields.io/github/followers/robertobozzini?label=Follow&style=social)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About me
+
+```ts
+const roberto = {
+  pronouns: "he" | "him",
+  code: ["C++", "Python"],
+  tools: ["Git", "Linux", "AWS"],
+  interests: ["Competitive Programming", "Algorithms"],
+  education: "B.Sc. in Computer Science @ University of Milan"
+};
+```
+---
+
+### Featured Projects
+
+* ♟️ **[Chess Engine](https://github.com/robertobozzini/chess_engine)**\
+  A C++ chess engine exploring algorithms and data structures outside of competitive programming.
+
