@@ -3,7 +3,7 @@
 🎓 I'm a Computer Science student at the [University of Milan (UniMi)](https://www.unimi.it/en).  
 ⚡ I enjoy competitive programming and learning about things by creating and experimenting.
 
-[![LinkedIn: Roberto Bozzini](https://img.shields.io/badge/-Roberto_Bozzini-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/roberto-bozzini-6370ba427/)
+[![LinkedIn: Roberto Bozzini](https://img.shields.io/badge/-Roberto_Bozzini-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/roberto-bozzini/)
 ![GitHub followers](https://img.shields.io/github/followers/robertobozzini?label=Follow&style=social)
 
 ---
